@@ -1,0 +1,137 @@
+/* ===============================
+   GENERAL STYLES
+   =============================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #000000;
+}
+
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===============================
+   HEADER
+   =============================== */
+
+header {
+    background-color: #000000;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-style: italic;
+}
+
+/* ===============================
+   NAVIGATION
+   =============================== */
+
+nav {
+    background-color: #000000;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: #fff;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #3d81e7;
+}
+
+/* ===============================
+   MAIN CONTENT
+   =============================== */
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+article {
+    flex: 3;
+    padding: 20px;
+    background-color: #fff;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+aside {
+    flex: 1;
+    padding: 20px;
+    margin: 10px;
+    background-color: #e2e2e2;
+    border-radius: 5px;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+/* ===============================
+   TABLE STYLES
+   =============================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #000000;
+    color: #fff;
+}
+
+/* ===============================
+   FOOTER
+   =============================== */
+
+footer {
+    background-color: #000000;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #4e50d8;
+}
